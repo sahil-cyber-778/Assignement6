@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | Yatra Sathi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center;">Book Your Trip</h1>
+            
+            <form id="booking-form" class="booking-form">
+                
+                <div class="form-group">
+                    <label for="package">Choose Package:</label>
+                    <select id="package" name="package" required>
+                        <option value="1">Paris, France</option>
+                        <option value="2">Kyoto, Japan</option>
+                        <option value="3">Bali, Indonesia</option>
+                        <option value="4">Cairo, Egypt</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="check-in">Check-in Date:</label>
+                    <input type="date" id="check-in" name="check-in" required>
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Check-out Date:</label>
+                    <input type="date" id="check-out" name="check-out" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests" min="1" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="promo-code">Promo Code:</label>
+                    <input type="text" id="promo-code" name="promo-code" placeholder="e.g., EARLYBIRD">
+                </div>
+
+                <h2 id="estimated-total" style="text-align:center;">Your estimate will appear here.</h2>
+                
+                <button type="submit" id="submit-booking" class="btn" disabled>Submit Booking</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Yatra Sathi. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
